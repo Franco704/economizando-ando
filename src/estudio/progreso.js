@@ -11,6 +11,7 @@ export const alCambiarProgreso = (fn) => oyentes.add(fn);
 const avisar = () => oyentes.forEach((fn) => fn());
 
 export function alternarHecha(id) {
+  if (!hechas.has(id)) globalThis.gcEvento?.('leccion', id);
   hechas.has(id) ? hechas.delete(id) : hechas.add(id);
   almacen.guardar('ec-done', [...hechas]);
   avisar();
