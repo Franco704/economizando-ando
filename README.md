@@ -39,6 +39,10 @@ El diseño es *mobile-first*: en el celular todo se alcanza desde el dock inferi
 
 ## También probá
 
+### 1.er año
+
+- [Proyectando Ando](https://franco704.github.io/proyectando-ando/): Álgebra y Geometría Analítica ([repositorio](https://github.com/Franco704/proyectando-ando))
+
 ### 2.º año
 
 - [Integrando Ando](https://franco704.github.io/integrando-ando/): Análisis Matemático II ([repositorio](https://github.com/Franco704/integrando-ando))
